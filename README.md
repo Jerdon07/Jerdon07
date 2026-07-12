@@ -27,15 +27,15 @@
   </a>
 
   <a>
+    <img src="https://img.shields.io/badge/Filament-FF8C00?style=for-the-badge&logo=laravel&logoColor=FF2D20&label=PHP&labelColor=black">
+  </a>
+
+  <a>
     <img src="https://img.shields.io/badge/Postgresql-336791?style=for-the-badge&logo=postgresql&logoColor=336791&label=DB&labelColor=black">
   </a>
 
   <a>
     <img src="https://img.shields.io/badge/Inertia-9553E9?style=for-the-badge&logo=inertia&logoColor=9553E9&label=JS&labelColor=black">
-  </a>
-
-  <a>
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=black">
   </a>
   
 </p>
