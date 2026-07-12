@@ -14,27 +14,27 @@
 ### 🛠 Tech Stack
 
 <p align="center">
-  <a href="https://laravel.com/" target="_blank">
+  <a>
     <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FF2D20&label=PHP&labelColor=black">
   </a>
 
-  <a href="https://vuejs.org/" target="_blank">
+  <a>
     <img src="https://img.shields.io/badge/Vue-42b883?style=for-the-badge&logo=vuedotjs&logoColor=42b883&label=TS&labelColor=black">
   </a>
 
-  <a href="https://react.dev/" target="_blank">
+  <a>
     <img src="https://img.shields.io/badge/React-61DBFB?style=for-the-badge&logo=react&logoColor=61DBFB&label=TS&labelColor=black">
   </a>
 
-  <a href="https://www.postgresql.org/" target="_blank">
+  <a>
     <img src="https://img.shields.io/badge/Postgresql-336791?style=for-the-badge&logo=postgresql&logoColor=336791&label=DB&labelColor=black">
   </a>
 
-  <a href="https://inertiajs.com/" target="_blank">
+  <a>
     <img src="https://img.shields.io/badge/Inertia-9553E9?style=for-the-badge&logo=inertia&logoColor=9553E9&label=JS&labelColor=black">
   </a>
 
-  <a href="https://www.figma.com/" target="_blank">
+  <a>
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=black">
   </a>
   
