@@ -6,7 +6,7 @@
   🚀 BSIT Web-Tech from <a href="https://www.uc-bcf.edu.ph/">University of the Cordilleras</a>.<br/>
   🏗️ Backend-focused system designer.<br/>
   🔗 More about me? click <a href="https://jerdon-litaoen.vercel.app/">here</a>!<br/>
-  🛠️ Building <a href="https://hrvst.free.laravel.cloud">Hrvst</a>: La Trinidad Vegetable Trading Post.<br/>
+  🛠️ Building <a href="https://hrvst.laravel.cloud">Hrvst</a>: La Trinidad Vegetable Trading Post.<br/>
   📍 Baguio, Philippines.
 </p>
 <br clear="left"/>
@@ -56,7 +56,7 @@
 
 ### 🏆 Highlights
 
-- Shipped <a href="https://hrvst.free.laravel.cloud">Hrvst</a> using VILT Stack
+- Shipped <a href="https://hrvst.laravel.cloud">Hrvst</a> using VILT Stack
 - Collaborating in Agile Development Projects [<a href="https://zigmafy.com/">Zigmafy</a>, <a href="https://mobile.zircuvia.com/">ZircuVia</a>]
 - Scrum Master & Quality Assurance intern at <a href="https://www.iol.ph/">IOL Inc</a>.
 
