@@ -1,4 +1,4 @@
-## Jerdon Litaoen, Full-Stack Architect
+## Jerdon Litaoen, Full-Stack Developer
 
 <p>
   <img align="left" width="100" src="https://github.com/user-attachments/assets/10583cdc-d040-47d2-b803-64985e66e373" />
