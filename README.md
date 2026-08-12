@@ -3,10 +3,10 @@
 <p>
   <img align="left" width="100" src="https://github.com/user-attachments/assets/10583cdc-d040-47d2-b803-64985e66e373" />
   
-  🚀 BSIT Web-Tech from <a href="https://www.uc-bcf.edu.ph/">University of the Cordilleras</a>.<br/>
-  🏗️ Backend-focused system designer.<br/>
+  🚀 Web Dev: <a href="https://www.uc-bcf.edu.ph/">University of the Cordilleras</a>.<br/>
   🔗 More about me? click <a href="https://jerdon-litaoen.vercel.app/">here</a>!<br/>
-  🛠️ Building <a href="https://hrvst.laravel.cloud">Hrvst</a>: La Trinidad Vegetable Trading Post.<br/>
+  🎯 Building <a href="https://github.com/Jerdon07/Cached">Inventory Management System</a><br/>
+  ✅ Shipped <a href="https://hrvst.laravel.cloud">Market Coordination System</a><br/>
   📍 Baguio, Philippines.
 </p>
 <br clear="left"/>
