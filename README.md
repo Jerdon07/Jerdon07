@@ -42,45 +42,12 @@
 
 ---
 
-### 🎯 Objective & Mastery
-- Expanding system designing skills
-- Cultivating backend architecture skill
-- Mastering Laravel Framework
-
-### 📚 Design Principles
-- Convention over Configuration
-- Service-Action Pattern
-- Domain-Driven-Design
-- Role-Based Access Control (RBAC)
-- N+1 Eager Loading
-
-### 🏆 Highlights
-
-- Shipped <a href="https://hrvst.laravel.cloud">Hrvst</a> using VILT Stack
-- Collaborating in Agile Development Projects [<a href="https://zigmafy.com/">Zigmafy</a>, <a href="https://mobile.zircuvia.com/">ZircuVia</a>]
-- Scrum Master & Quality Assurance intern at <a href="https://www.iol.ph/">IOL Inc</a>.
-
----
-
 ### 📊 GitHub Stats
 
 <div align="center">
-
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Jerdon07&show_icons=true&theme=react&hide_border=false" />
 
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jerdon07&theme=react&hide_border=false&layout=compact" />
 
   <img height="170em" src="https://streak-stats.demolab.com?user=Jerdon07&theme=react&hide_border=false" />
 
-  <div style="border: 2px solid #30363d; border-radius: 8px; padding: 10px; width: fit-content;">
-    <img width="540px" src="https://github-readme-activity-graph.vercel.app/graph?username=Jerdon07&theme=react&hide_border=true" />
-  </div>
-
 </div>
-
-## 📬 Contact
-
-<p>
-  <a href="mailto:jdlitaoen@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/jerdon-litaoen/">LinkedIn</a>
-</p>
